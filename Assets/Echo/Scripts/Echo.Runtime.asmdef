@@ -1,0 +1,5 @@
+{
+  "name": "Echo.Runtime",
+  "rootNamespace": "Echo",
+  "references": ["Unity.InputSystem", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Echo.EditModeTests",
+  "references": ["Echo.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
